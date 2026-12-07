@@ -1,0 +1,17 @@
+node_modules/
+.svelte-kit/
+build/
+cache/
+.venv/
+.env
+.env.*
+playwright-report/
+test-results/
+
+# Local portfolio screenshots
+/middy-portfolio-map.png
+/middy-portfolio-results.png
+
+# Local logs and OS metadata
+npm-debug.log*
+.DS_Store

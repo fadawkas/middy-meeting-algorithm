@@ -1,0 +1,5 @@
+{
+  "extends": "$app/tsconfig",
+  "include": ["src", "tests", "*.ts"],
+  "compilerOptions": { "strict": true, "skipLibCheck": true, "allowImportingTsExtensions": true }
+}
